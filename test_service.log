@@ -1,0 +1,7 @@
+Набор данных: recsys
+1. OK | Новый пользователь | GET /recommendations | {'user_id': 2000000, 'source': 'popular', 'track_ids': [53404, 33311009, 178529, 35505245, 24692821, 795836, 6705392, 32947997, 37384, 45499814], 'sources': ['popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular']}
+2. OK | Без онлайн-истории | GET /recommendations | {'user_id': 0, 'source': 'ranked', 'track_ids': [3690487, 22075115, 21410419, 20623042, 4191608, 17053559, 21221226, 17314655, 14697224, 105541], 'sources': ['ranked', 'ranked', 'ranked', 'ranked', 'ranked', 'ranked', 'ranked', 'ranked', 'ranked', 'ranked']}
+POST /events | 201 | user_id=0 track_id= 3690487
+3. OK | После прослушивания | GET /recommendations | {'user_id': 0, 'source': 'mixed', 'track_ids': [580648, 22075115, 10302216, 21410419, 29728418, 20623042, 21221226, 4191608, 17037629, 17053559], 'sources': ['online', 'ranked', 'online', 'ranked', 'online', 'ranked', 'online', 'ranked', 'online', 'ranked']}
+OK | Повтор, два события, изоляция историй, k, ошибки ввода, нет соседей
+Все три сценария и дополнительные проверки пройдены.
