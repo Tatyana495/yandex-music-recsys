@@ -167,3 +167,18 @@ cython_debug/
 
 # project environment
 env_recsys_start/
+
+# Project data and environments
+.env
+.venv/
+.bootstrap/
+recsys/
+demo_data/
+*.parquet
+*.sqlite3*
+*.partial
+*.zip
+project.pid
+
+# Service test results
+!test_service.log
